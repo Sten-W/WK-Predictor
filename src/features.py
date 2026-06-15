@@ -89,26 +89,30 @@ def build_feature_table(results: pd.DataFrame, ranking_lookup: dict, fallback_lo
 
         rows.append({**base,
             "team": home, "opponent": away,
-            "attack_strength":  att_h,
-            "opponent_defense": def_a,
-            "form":             form_h,
-            "clean_sheet_rate": csr_h,
-            "recent_goals_5":   rg5_h,
-            "h2h_goal_diff":    h2h_h,
-            "ranking_diff":     pts_h - pts_a,
-            "goals_scored":     gh,
+            "attack_strength":    att_h,
+            "opponent_defense":   def_a,
+            "form":               form_h,
+            "clean_sheet_rate":   csr_h,
+            "recent_goals_5":     rg5_h,
+            "h2h_goal_diff":      h2h_h,
+            "ranking_diff":       pts_h - pts_a,
+            "opp_clean_sheet_rate": csr_a,   # defender's clean sheet rate
+            "opp_form":             form_a,  # defender's form
+            "goals_scored":       gh,
         })
 
         rows.append({**base,
             "team": away, "opponent": home,
-            "attack_strength":  att_a,
-            "opponent_defense": def_h,
-            "form":             form_a,
-            "clean_sheet_rate": csr_a,
-            "recent_goals_5":   rg5_a,
-            "h2h_goal_diff":    h2h_a,
-            "ranking_diff":     pts_a - pts_h,
-            "goals_scored":     ga,
+            "attack_strength":    att_a,
+            "opponent_defense":   def_h,
+            "form":               form_a,
+            "clean_sheet_rate":   csr_a,
+            "recent_goals_5":     rg5_a,
+            "h2h_goal_diff":      h2h_a,
+            "ranking_diff":       pts_a - pts_h,
+            "opp_clean_sheet_rate": csr_h,   # defender's clean sheet rate
+            "opp_form":             form_h,  # defender's form
+            "goals_scored":       ga,
         })
 
         # ── update history AFTER features are computed ───────────────────────

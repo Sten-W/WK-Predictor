@@ -1,0 +1,73 @@
+group,team_a,team_b,expected_goals_a,expected_goals_b,predicted_score_a,predicted_score_b
+A,Mexico,South Korea,1.29,0.9,1,0
+A,Mexico,South Africa,1.7,0.74,1,0
+A,Mexico,Czech Republic,1.61,0.91,1,0
+A,South Korea,South Africa,1.59,0.92,1,0
+A,South Korea,Czech Republic,1.42,1.04,1,1
+A,South Africa,Czech Republic,1.01,1.48,1,1
+B,Canada,Switzerland,0.96,1.49,0,1
+B,Canada,Qatar,1.64,0.98,1,0
+B,Canada,Bosnia and Herzegovina,1.57,0.93,1,0
+B,Switzerland,Qatar,1.97,0.88,1,0
+B,Switzerland,Bosnia and Herzegovina,1.8,0.83,1,0
+B,Qatar,Bosnia and Herzegovina,1.36,1.13,1,1
+C,Brazil,Morocco,1.02,1.2,1,1
+C,Brazil,Scotland,1.78,0.78,1,0
+C,Brazil,Haiti,2.94,0.64,2,0
+C,Morocco,Scotland,1.72,0.63,1,0
+C,Morocco,Haiti,2.1,0.6,2,0
+C,Scotland,Haiti,1.76,0.91,1,0
+D,United States,Paraguay,1.57,0.84,1,0
+D,United States,Australia,1.37,1.0,1,0
+D,United States,Turkey,1.33,1.06,1,1
+D,Paraguay,Australia,0.92,1.29,0,1
+D,Paraguay,Turkey,0.91,1.37,0,1
+D,Australia,Turkey,1.16,1.3,1,1
+E,Germany,Ecuador,1.43,0.92,1,0
+E,Germany,Ivory Coast,1.71,0.9,1,0
+E,Germany,Curaçao,2.13,0.74,2,0
+E,Ecuador,Ivory Coast,1.22,0.85,1,0
+E,Ecuador,Curaçao,1.74,0.7,1,0
+E,Ivory Coast,Curaçao,1.69,0.84,1,0
+F,Netherlands,Japan,1.46,1.05,1,1
+F,Netherlands,Tunisia,1.88,0.84,1,0
+F,Netherlands,Sweden,1.91,0.77,1,0
+F,Japan,Tunisia,1.69,0.89,1,0
+F,Japan,Sweden,1.79,0.87,1,0
+F,Tunisia,Sweden,1.25,1.33,1,1
+G,Belgium,Iran,1.63,0.98,1,0
+G,Belgium,Egypt,1.77,0.88,1,0
+G,Belgium,New Zealand,2.33,0.68,2,0
+G,Iran,Egypt,1.29,1.02,1,1
+G,Iran,New Zealand,1.9,0.72,1,0
+G,Egypt,New Zealand,1.59,0.73,1,0
+H,Spain,Uruguay,1.79,0.82,1,0
+H,Spain,Saudi Arabia,2.25,0.66,2,0
+H,Spain,Cape Verde,2.29,0.76,2,0
+H,Uruguay,Saudi Arabia,1.66,0.69,1,0
+H,Uruguay,Cape Verde,1.83,0.74,1,0
+H,Saudi Arabia,Cape Verde,1.31,1.02,1,1
+I,France,Senegal,1.84,0.89,1,0
+I,France,Norway,2.28,0.73,2,0
+I,France,Iraq,2.16,0.64,2,0
+I,Senegal,Norway,1.61,0.89,1,0
+I,Senegal,Iraq,1.67,0.76,1,0
+I,Norway,Iraq,1.3,0.93,1,0
+J,Argentina,Austria,1.74,0.83,1,0
+J,Argentina,Algeria,2.02,0.71,2,0
+J,Argentina,Jordan,1.99,0.71,1,0
+J,Austria,Algeria,1.45,1.08,1,1
+J,Austria,Jordan,1.71,0.83,1,0
+J,Algeria,Jordan,1.58,0.89,1,0
+K,Portugal,Colombia,1.54,1.06,1,1
+K,Portugal,Uzbekistan,2.01,0.78,2,0
+K,Portugal,DR Congo,1.88,0.78,1,0
+K,Colombia,Uzbekistan,1.74,0.81,1,0
+K,Colombia,DR Congo,1.74,0.8,1,0
+K,Uzbekistan,DR Congo,1.1,1.14,1,1
+L,England,Croatia,1.47,0.97,1,0
+L,England,Panama,2.08,0.61,2,0
+L,England,Ghana,1.89,0.67,1,0
+L,Croatia,Panama,1.59,0.88,1,0
+L,Croatia,Ghana,1.85,0.78,1,0
+L,Panama,Ghana,1.53,0.85,1,0
